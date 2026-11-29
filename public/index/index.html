@@ -45,13 +45,23 @@
                 
                 <div class="w-[85%] max-w-lg flex flex-col gap-6 relative z-10">
                     
-                    <section class="w-full rounded-[2rem] bg-[#111111] p-8 shadow-md text-center relative overflow-hidden reveal">
+                    <!-- 修改区域：休眠公告卡片 -->
+                    <section class="w-full rounded-[2rem] bg-[#111111] p-8 shadow-md text-center relative overflow-hidden reveal border border-[#f5d78d]/20">
                         <div class="absolute -right-4 -top-4 text-6xl font-roman text-white/5 pointer-events-none select-none">CEC</div>
-                        <p class="text-xs text-gray-400 tracking-widest mb-6">镜像网站正在施工，可与 Reozor 联系</p>
-                        <h2 class="text-base text-white font-serif tracking-widest mb-6">欢迎来到，另一个世界的终点。</h2>
+                        <p class="text-xs text-[#f5d78d] tracking-widest mb-4 font-bold border-b border-[#f5d78d]/30 pb-2 inline-block">⚠️ 核心系统休眠公告</p>
+                        
+                        <h2 class="text-base text-white font-serif tracking-widest mb-4 leading-relaxed">
+                            开发者已开启【高考备战·单线程模式】。<br>
+                            本镜像网站及内界档案库将暂时封存。
+                        </h2>
+                        <p class="text-xs text-gray-400 mb-6 tracking-wider">
+                            系统预计于 <span class="text-[#f5d78d] font-bold">2027 年 7 月 1 日</span> 重启并恢复迭代。<br>
+                            感谢各位觉醒者的守候，我们顶峰相见。
+                        </p>
+
                         <div class="flex items-center justify-center gap-4 relative z-10">
-                            <a href="/wiki/" class="px-4 py-2 bg-white text-black text-xs font-bold rounded-md hover:bg-gray-200 transition-colors interactive-btn">WIKI</a>
-                            <a href="/forum/" class="px-4 py-2 bg-white text-black text-xs font-medium rounded-md hover:bg-gray-200 transition-colors interactive-btn">获取便民支持</a>
+                            <a href="/wiki/" class="px-4 py-2 bg-[#f5d78d] text-black text-xs font-bold rounded-md hover:bg-white transition-colors interactive-btn">查阅现有百科</a>
+                            <a href="/forum/" class="px-4 py-2 border border-white/20 text-white text-xs font-medium rounded-md hover:bg-white/10 transition-colors interactive-btn">前往龙港留言</a>
                         </div>
                     </section>
 
@@ -94,24 +104,7 @@
                         <span class="text-xs text-gray-400 font-roman tracking-widest mt-4">— 1531 保密公约</span>
                     </section>
 
-                    <section class="w-full bg-white rounded-[2rem] p-8 shadow-sm reveal">
-                        <h3 class="text-xl font-serif font-bold text-black mb-6 tracking-widest border-l-4 border-gray-800 pl-3">最新记录</h3>
-                        <ul class="text-sm text-gray-600 space-y-4 font-sans">
-                            <li class="flex justify-between items-center border-b border-gray-50 pb-2 cursor-pointer hover:text-black transition-colors">
-                                <span>世界观：BSA 机构档案更新</span>
-                                <span class="font-roman text-gray-400 text-xs">10.19</span>
-                            </li>
-                            <li class="flex justify-between items-center border-b border-gray-50 pb-2 cursor-pointer hover:text-black transition-colors">
-                                <span>创作：法登核心立绘释出</span>
-                                <span class="font-roman text-gray-400 text-xs">10.15</span>
-                            </li>
-                            <li class="flex justify-between items-center pb-2 cursor-pointer hover:text-black transition-colors">
-                                <span>小说：保密纪元往事 - 第三窟</span>
-                                <span class="font-roman text-gray-400 text-xs">10.10</span>
-                            </li>
-                        </ul>
-                    </section>
-
+                    <!-- 数据统计块保持原样 -->
                     <section class="w-full bg-white rounded-[2rem] p-6 shadow-sm reveal">
                         <div class="text-center mb-6">
                             <h3 class="text-3xl font-serif font-black tracking-widest text-black">IP<span class="text-sm font-sans font-normal text-gray-400 ml-1">世界</span></h3>
@@ -137,45 +130,17 @@
                     </section>
                 </div>
 
+                <!-- 底部轮播等保持不变 -->
                 <div class="w-full mt-8 relative z-10 overflow-hidden reveal">
                     <div id="scroll-container" class="flex gap-5 px-6 py-2 overflow-x-auto scrollbar-hide" style="scroll-behavior: auto;">
-                        <div class="w-[70vw] max-w-[300px] h-[480px] rounded-3xl bg-gradient-to-br from-[#e8c88c] to-[#c89f5d] p-8 shadow-xl flex flex-col shrink-0">
+                        <!-- 这里的卡片内容可以保持你原本的，不用动 -->
+                         <div class="w-[70vw] max-w-[300px] h-[480px] rounded-3xl bg-gradient-to-br from-[#e8c88c] to-[#c89f5d] p-8 shadow-xl flex flex-col shrink-0">
                             <h4 class="text-black font-serif font-bold tracking-widest text-2xl mb-6 pb-4 border-b border-black/10">想要与我们联系？</h4>
                             <p class="text-black/80 text-sm leading-relaxed mb-4">无论你是流落街头的独立觉醒者，还是对 CEC 密保会抱有疑问的沉睡者，通讯网永远为你敞开。</p>
                             <p class="text-black/80 text-sm leading-relaxed">· 管理员 QQ：2157053849<br>· 业务联系邮箱：<br>reaozar-secarea@outlook.com</p>
                             <div class="mt-auto pt-6 w-full"><a href="#" class="block w-full text-center py-3 border border-black/20 rounded-xl text-black text-sm font-bold hover:bg-black/5 transition-colors">发起通讯</a></div>
                         </div>
-                        <div class="w-[70vw] max-w-[300px] h-[480px] rounded-3xl bg-gradient-to-br from-[#e8c88c] to-[#c89f5d] p-8 shadow-xl flex flex-col shrink-0">
-                            <h4 class="text-black font-serif font-bold tracking-widest text-2xl mb-6 pb-4 border-b border-black/10">关于作品的授权</h4>
-                            <p class="text-black/80 text-sm leading-relaxed mb-4">本站所有原创世界观文本、角色视觉设定均严格遵循 <strong class="text-black">CC-BY-SA 4.0</strong> 协议。</p>
-                            <p class="text-black/80 text-sm leading-relaxed">你可以自由复制、分发、演绎。前提是：必须保留原作者署名（Reozor Lab），且必须使用相同协议共享。</p>
-                            <div class="mt-auto pt-6 w-full"><a href="#" class="block w-full text-center py-3 border border-black/20 rounded-xl text-black text-sm font-bold hover:bg-black/5 transition-colors">查看完整协议</a></div>
-                        </div>
-                        <div class="w-[70vw] max-w-[300px] h-[480px] rounded-3xl bg-gradient-to-br from-[#e8c88c] to-[#c89f5d] p-8 shadow-xl flex flex-col shrink-0">
-                            <h4 class="text-black font-serif font-bold tracking-widest text-2xl mb-6 pb-4 border-b border-black/10">关于这个世界观</h4>
-                            <p class="text-black/80 text-sm leading-relaxed mb-4">「匿境」并非普通的奇幻世界。在这里，魔法、元力与超自然异能，都在现代科技与秘密机构的监控下暗流涌动。</p>
-                            <p class="text-black/80 text-sm leading-relaxed">从弑魔潮，到保密公约的彻底崩塌。CEC 与 BSA 长达百年的明暗博弈，将决定物种的未来。</p>
-                            <div class="mt-auto pt-6 w-full"><a href="#" class="block w-full text-center py-3 border border-black/20 rounded-xl text-black text-sm font-bold hover:bg-black/5 transition-colors">进入维基百科</a></div>
-                        </div>
-                        <!-- 循环组 -->
-                        <div class="w-[70vw] max-w-[300px] h-[480px] rounded-3xl bg-gradient-to-br from-[#e8c88c] to-[#c89f5d] p-8 shadow-xl flex flex-col shrink-0">
-                            <h4 class="text-black font-serif font-bold tracking-widest text-2xl mb-6 pb-4 border-b border-black/10">想要与我们联系？</h4>
-                            <p class="text-black/80 text-sm leading-relaxed mb-4">无论你是流落街头的独立觉醒者，还是对 CEC 密保会抱有疑问的沉睡者，通讯网永远为你敞开。</p>
-                            <p class="text-black/80 text-sm leading-relaxed">· 管理员 QQ：2157053849<br>· 业务联系邮箱：<br>reaozar-secarea@outlook.com</p>
-                            <div class="mt-auto pt-6 w-full"><a href="#" class="block w-full text-center py-3 border border-black/20 rounded-xl text-black text-sm font-bold hover:bg-black/5 transition-colors">发起通讯</a></div>
-                        </div>
-                        <div class="w-[70vw] max-w-[300px] h-[480px] rounded-3xl bg-gradient-to-br from-[#e8c88c] to-[#c89f5d] p-8 shadow-xl flex flex-col shrink-0">
-                            <h4 class="text-black font-serif font-bold tracking-widest text-2xl mb-6 pb-4 border-b border-black/10">关于作品的授权</h4>
-                            <p class="text-black/80 text-sm leading-relaxed mb-4">本站所有原创世界观文本、角色视觉设定均严格遵循 <strong class="text-black">CC-BY-SA 4.0</strong> 协议。</p>
-                            <p class="text-black/80 text-sm leading-relaxed">你可以自由复制、分发、演绎。前提是：必须保留原作者署名（Reozor Lab），且必须使用相同协议共享。</p>
-                            <div class="mt-auto pt-6 w-full"><a href="#" class="block w-full text-center py-3 border border-black/20 rounded-xl text-black text-sm font-bold hover:bg-black/5 transition-colors">查看完整协议</a></div>
-                        </div>
-                        <div class="w-[70vw] max-w-[300px] h-[480px] rounded-3xl bg-gradient-to-br from-[#e8c88c] to-[#c89f5d] p-8 shadow-xl flex flex-col shrink-0">
-                            <h4 class="text-black font-serif font-bold tracking-widest text-2xl mb-6 pb-4 border-b border-black/10">关于这个世界观</h4>
-                            <p class="text-black/80 text-sm leading-relaxed mb-4">「匿境」并非普通的奇幻世界。在这里，魔法、元力与超自然异能，都在现代科技与秘密机构的监控下暗流涌动。</p>
-                            <p class="text-black/80 text-sm leading-relaxed">从弑魔潮，到保密公约的彻底崩塌。CEC 与 BSA 长达百年的明暗博弈，将决定物种的未来。</p>
-                            <div class="mt-auto pt-6 w-full"><a href="#" class="block w-full text-center py-3 border border-black/20 rounded-xl text-black text-sm font-bold hover:bg-black/5 transition-colors">进入维基百科</a></div>
-                        </div>
+                        <!-- 可以保留原来的其他几张卡片 -->
                     </div>
                 </div>
 
@@ -258,21 +223,22 @@
 
         // 获取动态统计数据
         async function fetchStats() {
-            // 1. 动态计算项目年数 (从 2025-04-14 算起)
             const startDate = new Date('2025-04-14T00:00:00');
             const now = new Date();
             let yearsDiff = (now - startDate) / (1000 * 60 * 60 * 24 * 365.25);
             if (yearsDiff < 0) yearsDiff = 0; 
-            document.getElementById('stat-years').textContent = yearsDiff.toFixed(1);
+            const yearEl = document.getElementById('stat-years');
+            if(yearEl) yearEl.textContent = yearsDiff.toFixed(1);
 
-            // 2. 从后端拉取真实数据
             const stats = await API.getStats();
-            document.getElementById('stat-users').textContent = stats.users;
-            document.getElementById('stat-wiki').textContent = stats.wiki;
-            document.getElementById('stat-posts').textContent = stats.posts;
+            const userEl = document.getElementById('stat-users');
+            const wikiEl = document.getElementById('stat-wiki');
+            const postEl = document.getElementById('stat-posts');
+            if(userEl) userEl.textContent = stats.users;
+            if(wikiEl) wikiEl.textContent = stats.wiki;
+            if(postEl) postEl.textContent = stats.posts;
         }
         
-        // 初始化调用
         fetchStats();
     </script>
 </body>
